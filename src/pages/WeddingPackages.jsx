@@ -92,7 +92,7 @@ export default function WeddingPackages() {
 - Marriage Date: ${formData.date || 'Not specified'}
 - Customization Requests: ${formData.customizations || 'None'}`;
     
-    window.open(`https://wa.me/919876543210?text=${encodeURIComponent(msg)}`, '_blank');
+    window.open(`https://wa.me/9528871265?text=${encodeURIComponent(msg)}`, '_blank');
     setInquirySent(true);
   };
 
